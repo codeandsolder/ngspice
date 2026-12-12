@@ -1,6 +1,6 @@
 {
   "source": "imr/ngspice:master",
-  "lastAttempt": 1797026348386,
+  "lastAttempt": 1797108347450,
   "observations": [
     {
       "sha": "a80f6e3e95d51534905b1f23410a951802666656",
@@ -8,7 +8,7 @@
     }
   ],
   "attemptRun": {
-    "id": 48884506553,
+    "id": 49024142762,
     "attempt": 1
   }
 }
