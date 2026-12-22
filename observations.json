@@ -1,10 +1,14 @@
 {
   "source": "imr/ngspice:master",
-  "lastAttempt": 1797943417208,
+  "lastAttempt": 1797943419486,
   "observations": [
     {
       "sha": "a80f6e3e95d51534905b1f23410a951802666656",
       "firstObserved": 1795362722329
+    },
+    {
+      "sha": "69fd6d4793d81182fc66ae090076c4e0d07fed84",
+      "firstObserved": 1797943419486
     }
   ],
   "attemptRun": {
